@@ -1,0 +1,440 @@
+{
+  "app": "JS Quest",
+  "appVersion": "v2026.12.02",
+  "schemaVersion": 3,
+  "generatedAt": "2026-12-04T22:50:41.570Z",
+  "learner": {
+    "displayName": "HaSaN"
+  },
+  "counts": {
+    "topics": 68,
+    "problemsTotal": 999,
+    "problemsSolved": 0,
+    "problemsByLevel": {
+      "Easy": 333,
+      "Medium": 333,
+      "Hard": 333
+    },
+    "practices": 0,
+    "notes": 0,
+    "bookmarks": 0
+  },
+  "topics": {
+    "choosing-a-language": {
+      "id": "choosing-a-language",
+      "order": 1,
+      "title": "choosing-a-language",
+      "completed": false
+    },
+    "syntax-basics": {
+      "id": "syntax-basics",
+      "order": 2,
+      "title": "syntax-basics",
+      "completed": false
+    },
+    "keywords-identifiers": {
+      "id": "keywords-identifiers",
+      "order": 3,
+      "title": "keywords-identifiers",
+      "completed": false
+    },
+    "data-type-string": {
+      "id": "data-type-string",
+      "order": 4,
+      "title": "data-type-string",
+      "completed": false
+    },
+    "data-type-number": {
+      "id": "data-type-number",
+      "order": 5,
+      "title": "data-type-number",
+      "completed": false
+    },
+    "data-type-boolean": {
+      "id": "data-type-boolean",
+      "order": 6,
+      "title": "data-type-boolean",
+      "completed": false
+    },
+    "data-type-null": {
+      "id": "data-type-null",
+      "order": 7,
+      "title": "data-type-null",
+      "completed": false
+    },
+    "data-type-undefined": {
+      "id": "data-type-undefined",
+      "order": 8,
+      "title": "data-type-undefined",
+      "completed": false
+    },
+    "input-console": {
+      "id": "input-console",
+      "order": 9,
+      "title": "input-console",
+      "completed": false
+    },
+    "input-reading-user": {
+      "id": "input-reading-user",
+      "order": 10,
+      "title": "input-reading-user",
+      "completed": false
+    },
+    "input-file": {
+      "id": "input-file",
+      "order": 11,
+      "title": "input-file",
+      "completed": false
+    },
+    "input-cli-args": {
+      "id": "input-cli-args",
+      "order": 12,
+      "title": "input-cli-args",
+      "completed": false
+    },
+    "input-gui": {
+      "id": "input-gui",
+      "order": 13,
+      "title": "input-gui",
+      "completed": false
+    },
+    "input-database": {
+      "id": "input-database",
+      "order": 14,
+      "title": "input-database",
+      "completed": false
+    },
+    "input-sensor-hardware": {
+      "id": "input-sensor-hardware",
+      "order": 15,
+      "title": "input-sensor-hardware",
+      "completed": false
+    },
+    "input-network-api": {
+      "id": "input-network-api",
+      "order": 16,
+      "title": "input-network-api",
+      "completed": false
+    },
+    "output-console": {
+      "id": "output-console",
+      "order": 17,
+      "title": "output-console",
+      "completed": false
+    },
+    "output-string-formatting": {
+      "id": "output-string-formatting",
+      "order": 18,
+      "title": "output-string-formatting",
+      "completed": false
+    },
+    "output-file": {
+      "id": "output-file",
+      "order": 19,
+      "title": "output-file",
+      "completed": false
+    },
+    "output-gui": {
+      "id": "output-gui",
+      "order": 20,
+      "title": "output-gui",
+      "completed": false
+    },
+    "output-database": {
+      "id": "output-database",
+      "order": 21,
+      "title": "output-database",
+      "completed": false
+    },
+    "output-audio-sound": {
+      "id": "output-audio-sound",
+      "order": 22,
+      "title": "output-audio-sound",
+      "completed": false
+    },
+    "output-graphical-chart": {
+      "id": "output-graphical-chart",
+      "order": 23,
+      "title": "output-graphical-chart",
+      "completed": false
+    },
+    "output-hardware-external": {
+      "id": "output-hardware-external",
+      "order": 24,
+      "title": "output-hardware-external",
+      "completed": false
+    },
+    "output-network-api": {
+      "id": "output-network-api",
+      "order": 25,
+      "title": "output-network-api",
+      "completed": false
+    },
+    "op-arithmetic": {
+      "id": "op-arithmetic",
+      "order": 26,
+      "title": "op-arithmetic",
+      "completed": false
+    },
+    "op-assignment": {
+      "id": "op-assignment",
+      "order": 27,
+      "title": "op-assignment",
+      "completed": false
+    },
+    "op-comparison": {
+      "id": "op-comparison",
+      "order": 28,
+      "title": "op-comparison",
+      "completed": false
+    },
+    "op-logical": {
+      "id": "op-logical",
+      "order": 29,
+      "title": "op-logical",
+      "completed": false
+    },
+    "op-bitwise": {
+      "id": "op-bitwise",
+      "order": 30,
+      "title": "op-bitwise",
+      "completed": false
+    },
+    "cf-if-else": {
+      "id": "cf-if-else",
+      "order": 31,
+      "title": "cf-if-else",
+      "completed": false
+    },
+    "cf-else-if": {
+      "id": "cf-else-if",
+      "order": 32,
+      "title": "cf-else-if",
+      "completed": false
+    },
+    "cf-switch": {
+      "id": "cf-switch",
+      "order": 33,
+      "title": "cf-switch",
+      "completed": false
+    },
+    "cf-for": {
+      "id": "cf-for",
+      "order": 34,
+      "title": "cf-for",
+      "completed": false
+    },
+    "cf-while": {
+      "id": "cf-while",
+      "order": 35,
+      "title": "cf-while",
+      "completed": false
+    },
+    "cf-do-while": {
+      "id": "cf-do-while",
+      "order": 36,
+      "title": "cf-do-while",
+      "completed": false
+    },
+    "cf-for-in-of": {
+      "id": "cf-for-in-of",
+      "order": 37,
+      "title": "cf-for-in-of",
+      "completed": false
+    },
+    "fn-parameters": {
+      "id": "fn-parameters",
+      "order": 38,
+      "title": "fn-parameters",
+      "completed": false
+    },
+    "fn-arguments": {
+      "id": "fn-arguments",
+      "order": 39,
+      "title": "fn-arguments",
+      "completed": false
+    },
+    "fn-return-value": {
+      "id": "fn-return-value",
+      "order": 40,
+      "title": "fn-return-value",
+      "completed": false
+    },
+    "fn-regular": {
+      "id": "fn-regular",
+      "order": 41,
+      "title": "fn-regular",
+      "completed": false
+    },
+    "fn-anonymous": {
+      "id": "fn-anonymous",
+      "order": 42,
+      "title": "fn-anonymous",
+      "completed": false
+    },
+    "fn-arrow": {
+      "id": "fn-arrow",
+      "order": 43,
+      "title": "fn-arrow",
+      "completed": false
+    },
+    "fn-local-scope": {
+      "id": "fn-local-scope",
+      "order": 44,
+      "title": "fn-local-scope",
+      "completed": false
+    },
+    "fn-global-scope": {
+      "id": "fn-global-scope",
+      "order": 45,
+      "title": "fn-global-scope",
+      "completed": false
+    },
+    "fn-recursive-call": {
+      "id": "fn-recursive-call",
+      "order": 46,
+      "title": "fn-recursive-call",
+      "completed": false
+    },
+    "fn-base-condition": {
+      "id": "fn-base-condition",
+      "order": 47,
+      "title": "fn-base-condition",
+      "completed": false
+    },
+    "fn-recursive-case": {
+      "id": "fn-recursive-case",
+      "order": 48,
+      "title": "fn-recursive-case",
+      "completed": false
+    },
+    "fn-advanced": {
+      "id": "fn-advanced",
+      "order": 49,
+      "title": "fn-advanced",
+      "completed": false
+    },
+    "arr-access-modify": {
+      "id": "arr-access-modify",
+      "order": 50,
+      "title": "arr-access-modify",
+      "completed": false
+    },
+    "arr-methods": {
+      "id": "arr-methods",
+      "order": 51,
+      "title": "arr-methods",
+      "completed": false
+    },
+    "arr-iteration": {
+      "id": "arr-iteration",
+      "order": 52,
+      "title": "arr-iteration",
+      "completed": false
+    },
+    "arr-multidimensional": {
+      "id": "arr-multidimensional",
+      "order": 53,
+      "title": "arr-multidimensional",
+      "completed": false
+    },
+    "obj-key-value": {
+      "id": "obj-key-value",
+      "order": 54,
+      "title": "obj-key-value",
+      "completed": false
+    },
+    "obj-access-modify": {
+      "id": "obj-access-modify",
+      "order": 55,
+      "title": "obj-access-modify",
+      "completed": false
+    },
+    "obj-nested": {
+      "id": "obj-nested",
+      "order": 56,
+      "title": "obj-nested",
+      "completed": false
+    },
+    "obj-methods": {
+      "id": "obj-methods",
+      "order": 57,
+      "title": "obj-methods",
+      "completed": false
+    },
+    "obj-iteration": {
+      "id": "obj-iteration",
+      "order": 58,
+      "title": "obj-iteration",
+      "completed": false
+    },
+    "err-syntax": {
+      "id": "err-syntax",
+      "order": 59,
+      "title": "err-syntax",
+      "completed": false
+    },
+    "err-runtime": {
+      "id": "err-runtime",
+      "order": 60,
+      "title": "err-runtime",
+      "completed": false
+    },
+    "err-logic": {
+      "id": "err-logic",
+      "order": 61,
+      "title": "err-logic",
+      "completed": false
+    },
+    "err-console-logging": {
+      "id": "err-console-logging",
+      "order": 62,
+      "title": "err-console-logging",
+      "completed": false
+    },
+    "err-reading-messages": {
+      "id": "err-reading-messages",
+      "order": 63,
+      "title": "err-reading-messages",
+      "completed": false
+    },
+    "err-debugger-breakpoints": {
+      "id": "err-debugger-breakpoints",
+      "order": 64,
+      "title": "err-debugger-breakpoints",
+      "completed": false
+    },
+    "err-try-catch": {
+      "id": "err-try-catch",
+      "order": 65,
+      "title": "err-try-catch",
+      "completed": false
+    },
+    "err-finally": {
+      "id": "err-finally",
+      "order": 66,
+      "title": "err-finally",
+      "completed": false
+    },
+    "err-detect-testing": {
+      "id": "err-detect-testing",
+      "order": 67,
+      "title": "err-detect-testing",
+      "completed": false
+    },
+    "err-problem-solving": {
+      "id": "err-problem-solving",
+      "order": 68,
+      "title": "err-problem-solving",
+      "completed": false
+    }
+  },
+  "problems": {},
+  "practices": {},
+  "notes": {
+    "markdownPath": "Practice/Notes.md",
+    "count": 0,
+    "items": []
+  },
+  "bookmarks": []
+}
