@@ -2,8 +2,8 @@
   "app": "JS Quest",
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
-  "deviceId": "dev-9187bdd5-e086-4325-87b7-0e341626560a",
-  "lastSuccessfulSync": "2026-12-04T23:05:50.730Z",
+  "deviceId": "dev-1d4a9374-fc09-4672-9bd0-07ffdddcb98e",
+  "lastSuccessfulSync": "2026-12-04T23:08:01.172Z",
   "localVersion": 3,
   "remoteVersion": 3,
   "syncStatus": "synced",
@@ -26,12 +26,12 @@
   },
   "conflict": null,
   "fileHashes": {
-    "Learning-Path/README.md": "d4334555fc6550c14b945ce58afeb79f9bf79b0b",
-    "Learning-Path/progress.json": "e62d632674dc43318f6c9c57d38d613f670f4d1b",
-    "Learning-Path/assessment-history.json": "26e2b1780bde0d22f73a65caaa61e2ec8d37ec8c",
+    "Learning-Path/README.md": "a71f4dd3814d7c4b24d2314aa04190d13d338530",
+    "Learning-Path/progress.json": "8144e95f889a8ee073e07f93c1e1739cbbba8256",
+    "Learning-Path/assessment-history.json": "302a4e58f66dd96e4b110f1cde9d4611fd798006",
     "Problem-Solving/README.md": "b840a521ebd1e195ed7745b6a9cf0ad7037da4e3",
-    "Practice/Notes.md": "56951bc14927105706ba745685210b1e744adb90",
-    "README.md": "f0dcf5f1dac1e3b885395d761f6645f180dd31d2",
-    "manifest.json": "b5f2182b5bea6632431e30a4aae354829692faf2"
+    "Practice/Notes.md": "b4f0140fd16cfb880b8c80f8ef96422a4e08be27",
+    "README.md": "eca742a14f95e18726009557fc635f83f2ab51c9",
+    "manifest.json": "0a12a74a4b55186737db295af946cee4b328e14a"
   }
 }
