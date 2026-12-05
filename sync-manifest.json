@@ -3,31 +3,21 @@
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
   "deviceId": "dev-d20d474d-e046-474a-85c2-241f677a3fba",
-  "lastSuccessfulSync": "2026-12-05T19:16:51.569Z",
-  "localVersion": 3,
-  "remoteVersion": 3,
+  "lastSuccessfulSync": "2026-12-05T19:18:04.056Z",
+  "localVersion": 4,
+  "remoteVersion": 4,
   "syncStatus": "synced",
   "pendingChanges": [],
   "tombstones": [],
   "diff": {
-    "createdCount": 8,
-    "updatedCount": 7,
+    "createdCount": 0,
+    "updatedCount": 6,
     "deletedCount": 0,
-    "createdSample": [
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/README.md",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/problem.js",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/test-cases.json",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/hints.md",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/attempts/history.json",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/attempts/attempt-001.js",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/solution.js",
-      "Problem-Solving/P001-Sum-Of-Two-Numbers/explanation.md"
-    ],
+    "createdSample": [],
     "updatedSample": [
       "Learning-Path/README.md",
       "Learning-Path/progress.json",
       "Learning-Path/assessment-history.json",
-      "Problem-Solving/README.md",
       "Practice/Notes.md",
       "README.md",
       "manifest.json"
@@ -36,9 +26,9 @@
   },
   "conflict": null,
   "fileHashes": {
-    "Learning-Path/README.md": "6dda0fc691919bdd670db071e8a0f829f5216731",
-    "Learning-Path/progress.json": "bdcbbdf4a2dca83ccc28a19ce4461676612c4822",
-    "Learning-Path/assessment-history.json": "cd0be041e8d1b1b9d4148d686c4b7f4e59e5b90d",
+    "Learning-Path/README.md": "1b15855358255382831a4f5a4294a89b52aa0cf0",
+    "Learning-Path/progress.json": "72ee3b69df9f3d567dfd5014c2285be59a58faa2",
+    "Learning-Path/assessment-history.json": "dfc1878e86db0f67192853e3208d7202b2d170e0",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/README.md": "ef9dd9d8cc070332a8201e4ab73dbc5a991a1379",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/problem.js": "9381c184fc788de6a0e839dcfc95b1a5972330bd",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/test-cases.json": "dc55be801a6d41804c54286b851c9cc469826ec0",
@@ -48,8 +38,8 @@
     "Problem-Solving/P001-Sum-Of-Two-Numbers/solution.js": "b3f49d10cf5719dd11a48c9b53bdd64924233085",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/explanation.md": "cc4d5b5f450d97a4867cf585ad52cadf4129d162",
     "Problem-Solving/README.md": "241782610cf6837627213df63ea05549efe0f58c",
-    "Practice/Notes.md": "0d94a6dfd7ff4d8c762a07c2f596745e9bed4f9e",
-    "README.md": "1794e37d667f013152c85bbced768022ebf2a53b",
-    "manifest.json": "370c61bef3c547738a1440766d2895be9d335fc9"
+    "Practice/Notes.md": "8a083910be37c172c53c03b4cbd0abe306e089fa",
+    "README.md": "7927eb1a61ae502340c080b5a54680f266665d24",
+    "manifest.json": "128ecc8f9d73ca769d7828c965ef0476c133b31d"
   }
 }
