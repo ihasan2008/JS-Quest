@@ -2,7 +2,7 @@
   "app": "JS Quest",
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
-  "exportedAt": "2026-12-05T04:24:52.634Z",
+  "exportedAt": "2026-12-05T19:16:49.051Z",
   "summary": {
     "totalTopics": 68,
     "completedCount": 0,
@@ -10,7 +10,7 @@
     "completionPercent": 0,
     "totalQuizzesTaken": 0,
     "totalExamsTaken": 0,
-    "solvedProblemsCount": 0
+    "solvedProblemsCount": 1
   },
   "completedLessons": [],
   "remainingTopicIds": [
@@ -83,7 +83,9 @@
     "err-detect-testing",
     "err-problem-solving"
   ],
-  "solvedProblems": [],
+  "solvedProblems": [
+    "sum-of-two"
+  ],
   "topicProgress": {},
   "topics": [
     {
@@ -1312,22 +1314,41 @@
     }
   ],
   "missionProgress": {},
-  "lessonDrafts": {},
+  "lessonDrafts": {
+    "problem:sum-of-two": "function addNumbers(a, b) {\n  // Return the sum of a and b\n  return a + b;\n}\n\naddNumbers(4, 7);\naddNumbers(-3, 5);"
+  },
   "lastActiveTopicId": "choosing-a-language",
   "gamification": {
-    "xp": 0,
+    "xp": 25,
     "topicXp": 0,
-    "problemXp": 0,
+    "problemXp": 25,
     "level": 0,
-    "stars": 0,
-    "dailyStreak": 0,
-    "bestDailyStreak": 0,
-    "problemStreak": 0,
-    "bestProblemStreak": 0,
-    "lastActivityDate": null,
-    "achievements": [],
-    "claimedRewardKeys": [],
-    "xpTransactions": []
+    "stars": 2,
+    "dailyStreak": 1,
+    "bestDailyStreak": 1,
+    "problemStreak": 1,
+    "bestProblemStreak": 1,
+    "lastActivityDate": "2026-12-05",
+    "achievements": [
+      {
+        "id": "first-solve",
+        "earnedAt": "2026-12-05T11:57:40.793Z"
+      }
+    ],
+    "claimedRewardKeys": [
+      "problem:sum-of-two",
+      "xp:problem:sum-of-two",
+      "achievement:first-solve"
+    ],
+    "xpTransactions": [
+      {
+        "id": "xp:problem:sum-of-two",
+        "activityId": "sum-of-two",
+        "activityType": "problem",
+        "rewardAmount": 25,
+        "completionDate": "2026-12-05T11:57:40.681Z"
+      }
+    ]
   },
   "certificate": {
     "eligible": false,

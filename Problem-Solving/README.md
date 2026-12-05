@@ -2,11 +2,11 @@
 
 Only problems that you have solved in JS Quest are added to this folder automatically.
 
-- **Solved**: 0 / 999
-- **Easy**: 0 / 333
+- **Solved**: 1 / 999
+- **Easy**: 1 / 333
 - **Medium**: 0 / 333
 - **Hard**: 0 / 333
 
 ## Solved Challenges
 
-_No problems solved yet. Pass all tests on any challenge in JS Quest to record it here._
+- [P001 — Sum of Two Numbers](./P001-Sum-Of-Two-Numbers/README.md) (Easy)

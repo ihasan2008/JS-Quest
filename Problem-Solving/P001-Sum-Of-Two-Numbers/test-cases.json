@@ -1,0 +1,49 @@
+{
+  "permanentId": "P001",
+  "problemKey": "sum-of-two",
+  "functionName": "addNumbers",
+  "visibleTests": [
+    {
+      "id": "v1",
+      "args": [
+        4,
+        7
+      ],
+      "expected": 11
+    },
+    {
+      "id": "v2",
+      "args": [
+        -3,
+        5
+      ],
+      "expected": 2
+    }
+  ],
+  "hiddenTests": [
+    {
+      "id": "h1",
+      "args": [
+        0,
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "id": "h2",
+      "args": [
+        -12,
+        -8
+      ],
+      "expected": -20
+    },
+    {
+      "id": "h3",
+      "args": [
+        1.5,
+        2.5
+      ],
+      "expected": 4
+    }
+  ]
+}
