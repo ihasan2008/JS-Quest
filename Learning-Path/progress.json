@@ -2,7 +2,7 @@
   "app": "JS Quest",
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
-  "exportedAt": "2026-12-05T19:18:02.115Z",
+  "exportedAt": "2026-12-06T10:17:24.583Z",
   "summary": {
     "totalTopics": 68,
     "completedCount": 0,
@@ -1364,7 +1364,7 @@
   },
   "learnerDisplayName": "HaSaN",
   "preferences": {
-    "language": "bn",
+    "language": "en",
     "theme": "dark",
     "editorFontSize": 16,
     "autoSave": true,

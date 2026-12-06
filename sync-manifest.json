@@ -3,9 +3,9 @@
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
   "deviceId": "dev-d20d474d-e046-474a-85c2-241f677a3fba",
-  "lastSuccessfulSync": "2026-12-05T19:18:04.056Z",
-  "localVersion": 4,
-  "remoteVersion": 4,
+  "lastSuccessfulSync": "2026-12-06T10:17:27.427Z",
+  "localVersion": 5,
+  "remoteVersion": 5,
   "syncStatus": "synced",
   "pendingChanges": [],
   "tombstones": [],
@@ -26,9 +26,9 @@
   },
   "conflict": null,
   "fileHashes": {
-    "Learning-Path/README.md": "1b15855358255382831a4f5a4294a89b52aa0cf0",
-    "Learning-Path/progress.json": "72ee3b69df9f3d567dfd5014c2285be59a58faa2",
-    "Learning-Path/assessment-history.json": "dfc1878e86db0f67192853e3208d7202b2d170e0",
+    "Learning-Path/README.md": "84b8fcc2d67d7a47078e195a4e5bb070c0ef6e6f",
+    "Learning-Path/progress.json": "cb51d42daa645cb35648d29d3124d3493e0ab965",
+    "Learning-Path/assessment-history.json": "d322fa11be99292a1bcc55e077ade916ef31a02e",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/README.md": "ef9dd9d8cc070332a8201e4ab73dbc5a991a1379",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/problem.js": "9381c184fc788de6a0e839dcfc95b1a5972330bd",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/test-cases.json": "dc55be801a6d41804c54286b851c9cc469826ec0",
@@ -38,8 +38,8 @@
     "Problem-Solving/P001-Sum-Of-Two-Numbers/solution.js": "b3f49d10cf5719dd11a48c9b53bdd64924233085",
     "Problem-Solving/P001-Sum-Of-Two-Numbers/explanation.md": "cc4d5b5f450d97a4867cf585ad52cadf4129d162",
     "Problem-Solving/README.md": "241782610cf6837627213df63ea05549efe0f58c",
-    "Practice/Notes.md": "8a083910be37c172c53c03b4cbd0abe306e089fa",
-    "README.md": "7927eb1a61ae502340c080b5a54680f266665d24",
-    "manifest.json": "128ecc8f9d73ca769d7828c965ef0476c133b31d"
+    "Practice/Notes.md": "2e5110c8a2b03cb5e8327fdf3f14be74798bb47d",
+    "README.md": "b93601b10274f2740cb696959e80c9a14ef9880e",
+    "manifest.json": "7a6afec044c2de774f17a0fb614952987da48c76"
   }
 }
