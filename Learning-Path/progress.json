@@ -2,7 +2,7 @@
   "app": "JS Quest",
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
-  "exportedAt": "2026-12-15T04:29:37.822Z",
+  "exportedAt": "2026-12-15T04:31:23.194Z",
   "summary": {
     "totalTopics": 68,
     "completedCount": 0,
@@ -1317,7 +1317,8 @@
   "missionProgress": {},
   "lessonDrafts": {
     "problem:sum-of-two": "function addNumbers(a, b) {\n  // Return the sum of a and b\n  return a + b;\n}\n\naddNumbers(4, 7);\naddNumbers(-3, 5);",
-    "problem:greeting-formatter": "function formatGreeting(name) {\n  // Trim whitespace and handle empty names\n  const cleaned = name.trim();\n  const target = cleaned.length > 0 ? cleaned : 'Learner';\n  return `Hello, ${target}!`;\n}\n\nformatGreeting(\" Ayesha \");\nformatGreeting(\" \");"
+    "problem:greeting-formatter": "function formatGreeting(name) {\n  // Trim whitespace and handle empty names\n  const cleaned = name.trim();\n  const target = cleaned.length > 0 ? cleaned : 'Learner';\n  return `Hello, ${target}!`;\n}\n\nformatGreeting(\" Ayesha \");\nformatGreeting(\" \");",
+    "practice:scratch": "// Write any JavaScript code here and press Run\nconsole.log(\"Hello, JS Sumon!\");\n"
   },
   "lastActiveTopicId": "choosing-a-language",
   "gamification": {
