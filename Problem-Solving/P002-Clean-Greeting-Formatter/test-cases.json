@@ -1,0 +1,44 @@
+{
+  "permanentId": "P002",
+  "problemKey": "greeting-formatter",
+  "functionName": "formatGreeting",
+  "visibleTests": [
+    {
+      "id": "v1",
+      "args": [
+        "  Ayesha  "
+      ],
+      "expected": "Hello, Ayesha!"
+    },
+    {
+      "id": "v2",
+      "args": [
+        "   "
+      ],
+      "expected": "Hello, Learner!"
+    }
+  ],
+  "hiddenTests": [
+    {
+      "id": "h1",
+      "args": [
+        "HaSaN"
+      ],
+      "expected": "Hello, HaSaN!"
+    },
+    {
+      "id": "h2",
+      "args": [
+        ""
+      ],
+      "expected": "Hello, Learner!"
+    },
+    {
+      "id": "h3",
+      "args": [
+        "  Tariq Rahman "
+      ],
+      "expected": "Hello, Tariq Rahman!"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "app": "JS Quest",
   "appVersion": "v2026.12.02",
   "schemaVersion": 3,
-  "exportedAt": "2026-12-06T10:17:24.583Z",
+  "exportedAt": "2026-12-15T04:29:37.822Z",
   "summary": {
     "totalTopics": 68,
     "completedCount": 0,
@@ -10,7 +10,7 @@
     "completionPercent": 0,
     "totalQuizzesTaken": 0,
     "totalExamsTaken": 0,
-    "solvedProblemsCount": 1
+    "solvedProblemsCount": 2
   },
   "completedLessons": [],
   "remainingTopicIds": [
@@ -84,7 +84,8 @@
     "err-problem-solving"
   ],
   "solvedProblems": [
-    "sum-of-two"
+    "sum-of-two",
+    "greeting-formatter"
   ],
   "topicProgress": {},
   "topics": [
@@ -1315,20 +1316,21 @@
   ],
   "missionProgress": {},
   "lessonDrafts": {
-    "problem:sum-of-two": "function addNumbers(a, b) {\n  // Return the sum of a and b\n  return a + b;\n}\n\naddNumbers(4, 7);\naddNumbers(-3, 5);"
+    "problem:sum-of-two": "function addNumbers(a, b) {\n  // Return the sum of a and b\n  return a + b;\n}\n\naddNumbers(4, 7);\naddNumbers(-3, 5);",
+    "problem:greeting-formatter": "function formatGreeting(name) {\n  // Trim whitespace and handle empty names\n  const cleaned = name.trim();\n  const target = cleaned.length > 0 ? cleaned : 'Learner';\n  return `Hello, ${target}!`;\n}\n\nformatGreeting(\" Ayesha \");\nformatGreeting(\" \");"
   },
   "lastActiveTopicId": "choosing-a-language",
   "gamification": {
-    "xp": 25,
+    "xp": 50,
     "topicXp": 0,
-    "problemXp": 25,
+    "problemXp": 50,
     "level": 0,
-    "stars": 2,
-    "dailyStreak": 1,
-    "bestDailyStreak": 1,
-    "problemStreak": 1,
-    "bestProblemStreak": 1,
-    "lastActivityDate": "2026-12-05",
+    "stars": 4,
+    "dailyStreak": 2,
+    "bestDailyStreak": 2,
+    "problemStreak": 2,
+    "bestProblemStreak": 2,
+    "lastActivityDate": "2026-12-06",
     "achievements": [
       {
         "id": "first-solve",
@@ -1338,9 +1340,18 @@
     "claimedRewardKeys": [
       "problem:sum-of-two",
       "xp:problem:sum-of-two",
-      "achievement:first-solve"
+      "achievement:first-solve",
+      "problem:greeting-formatter",
+      "xp:problem:greeting-formatter"
     ],
     "xpTransactions": [
+      {
+        "id": "xp:problem:greeting-formatter",
+        "activityId": "greeting-formatter",
+        "activityType": "problem",
+        "rewardAmount": 25,
+        "completionDate": "2026-12-06T17:15:59.234Z"
+      },
       {
         "id": "xp:problem:sum-of-two",
         "activityId": "sum-of-two",
@@ -1364,7 +1375,7 @@
   },
   "learnerDisplayName": "HaSaN",
   "preferences": {
-    "language": "en",
+    "language": "bn",
     "theme": "dark",
     "editorFontSize": 16,
     "autoSave": true,

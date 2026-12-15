@@ -1,0 +1,18 @@
+{
+  "permanentId": "P002",
+  "totalAttempts": 1,
+  "attempts": [
+    {
+      "attemptNumber": 1,
+      "id": "att_4df4cdd4-f352-439a-8bcb-34cd6f8ebbf5",
+      "problemId": "greeting-formatter",
+      "permanentId": "P002",
+      "passed": true,
+      "passedCount": 5,
+      "totalCount": 5,
+      "durationMs": 1,
+      "errorMessage": null,
+      "timestamp": "2026-12-06T17:15:59.234Z"
+    }
+  ]
+}
